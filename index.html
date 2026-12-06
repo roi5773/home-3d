@@ -47,7 +47,6 @@
 <div id="pad"><button class="u" data-k="padf" aria-label="קדימה">▲</button><button class="l" data-k="padl" aria-label="פנייה שמאלה">◀</button><button class="d" data-k="padb" aria-label="אחורה">▼</button><button class="r" data-k="padr" aria-label="פנייה ימינה">▶</button></div>
 <div id="btns">
   <button id="bTop">מבט מלמעלה</button>
-  <button id="bKitchen">מטבח</button>
   <button id="bWalk">הליכה</button>
   <button id="bTour">סיור</button>
   <button id="bNight">ערב</button>
@@ -1445,7 +1444,7 @@ function stepTour(now) {
 }
 
 document.getElementById('bTop').onclick = () => flyTo('top', 2);
-document.getElementById('bKitchen').onclick = () => flyTo('kitchen', 2.5);
+// (kitchen button removed per owner; #kitchen hash still works)
 // the first time walk or tour is used, the ceiling switches on by default (the button can still turn it off)
 let ceilFirst = true;
 function ceilDefault() { if (!ceilFirst) return; ceilFirst = false; ceilingOn = true; document.getElementById('bCeil').classList.add('on'); updateCeiling(); }
